@@ -3,9 +3,11 @@
   "version": "1.0.8",
   "description": "A module to convert proxy links to Sing-box format and back, based on Nekobox logic.",
   "main": "singbox-converter.js",
+  "types": "singbox-converter.d.ts",
   "type": "module",
   "files": [
     "singbox-converter.js",
+    "singbox-converter.d.ts",
     "README.md"
   ],
   "repository": {
